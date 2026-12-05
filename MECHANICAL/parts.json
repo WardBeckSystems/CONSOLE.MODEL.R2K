@@ -1,0 +1,37 @@
+{
+ "source": "WBS-CUSTOM / Metal Shop catalogue",
+ "parts": [
+  {
+   "part": "GR200M1",
+   "name": "R2K Blank Panel",
+   "catalogue": "R2K BLANK PANEL",
+   "rohs": true,
+   "shop": "Metal Shop",
+   "product": "GR200 blank panel"
+  },
+  {
+   "part": "MF250M9",
+   "name": "MF251 Outer Bracket",
+   "catalogue": "MF251 OUTER BRACKET",
+   "rohs": true,
+   "shop": "Metal Shop",
+   "product": "MF250 / MF251 frame"
+  },
+  {
+   "part": "R201M1",
+   "name": "R201 FacePlate",
+   "catalogue": "R201 FACEPLATE",
+   "rohs": true,
+   "shop": "Metal Shop",
+   "product": "R201"
+  },
+  {
+   "part": "R250M24RETRO-KIT",
+   "name": "Retro Kit for Sifam Meters",
+   "catalogue": "RETRO KIT FOR SIFAM METERS",
+   "rohs": true,
+   "shop": "Metal Shop",
+   "product": "R250"
+  }
+ ]
+}

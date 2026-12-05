@@ -12,6 +12,12 @@ Run in the archive's device simulator (https://wardbecksystems.github.io/WBSps.c
 - [MF250 - FRAME FOR R2K PSU](https://wardbecksystems.github.io/WBSps.ca/siumulation.html?plugin=mf250-frame-for-r2k-psu) — `SIMULATION/mf250-frame-for-r2k-psu.js`
 <!-- /simulations -->
 
+<!-- mechanical: tools/mech_parts.py -->
+## Mechanical parts
+
+4 custom Metal Shop parts (panels, covers, brackets, lenses, standoffs): [MECHANICAL/README.md](MECHANICAL/README.md).
+<!-- /mechanical -->
+
 Part of the Ward-Beck Systems Preservation Society archive — https://WBSps.ca · https://WBSps.Kuzub.com
 
 © Ward-Beck Systems (Ward-Beck.com - Ward-Beck.ca)
